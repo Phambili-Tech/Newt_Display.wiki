@@ -2,4 +2,4 @@
 * Placeholder 1
 
 ## APIs
-![Overview](MQTT-API-Summary.md)
+[Overview](//MQTT-API-Summary.md)
