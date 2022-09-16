@@ -17,6 +17,6 @@
 * Placeholder 1
 
 ## Key Links
-* Hardware files
-* Open Source Certification Records
-* About Phambili and Darian Johnson
+* [Hardware files](https://github.com/Phambili-Tech/Newt_Display_Hardware)
+* [Open Source Hardware Certification] (https://certification.oshwa.org/us002116.html)
+* [About Phambili and Darian Johnson] (https://phambili.tech/)
