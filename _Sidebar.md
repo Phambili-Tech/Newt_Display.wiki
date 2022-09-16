@@ -9,3 +9,14 @@
 * [Obliques](Oblique-API)
 * [Riddles](Riddle-API)
 * [**Source Code**](https://github.com/Phambili-Tech/Newt_Display/tree/master/src/Newt_Cloud)
+
+## FAQS
+* Placeholder 1
+
+## Get Your Own Newt
+* Placeholder 1
+
+## Key Links
+* Hardware files
+* Open Source Certification Records
+* About Phambili and Darian Johnson
