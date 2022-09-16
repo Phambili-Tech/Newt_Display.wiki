@@ -1,5 +1,3 @@
-# Overview #
-
 ## Summary ##
 The NEWT API framework is built between three main components
 
