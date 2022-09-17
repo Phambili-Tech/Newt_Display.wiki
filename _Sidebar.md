@@ -1,5 +1,5 @@
-## Newt 101
-* [Getting Started](Getting-Started)
+## Getting Started
+* [Setup and Menu](Setup)
 
 ## APIs
 * [Overview](MQTT-API-Summary)
