@@ -2,7 +2,8 @@ NEWT provides over the air upgrades. You'll see a "download" icon in the upper r
 
 You can perform an "Over The Air" download by navigating to the settings menu and selecting "download latest version".
 
-Manual Upgrades
+**Manual Upgrades**
+
 There are times when Newt fails to perform an "Over The Air" update. You can easily perform a manual update by following the steps below:
 
 1. Download the latest version of the code here -> https://phambili-pub.s3.amazonaws.com/Newt.ino_latest.bin
