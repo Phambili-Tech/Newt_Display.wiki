@@ -1,6 +1,8 @@
 ## Getting Started
 * [Setup and Menu Navigation](Setup)
 * [Functions](Functions)
+* [Upgrades](Upgrades)
+
 
 ## APIs
 * [Overview](MQTT-API-Summary)
@@ -10,6 +12,8 @@
 * [Obliques](Oblique-API)
 * [Riddles](Riddle-API)
 * [**Source Code**](https://github.com/Phambili-Tech/Newt_Display/tree/master/src/Newt_Cloud)
+
+
 
 ## FAQS
 * Placeholder 1
