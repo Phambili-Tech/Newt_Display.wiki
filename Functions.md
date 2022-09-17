@@ -1,5 +1,10 @@
 # Functions
 
+### Automatic Location and Timezone Setting
+Newt uses your IP address to:
+* determine your location (for weather and default units of measure)
+* set your timezone (and make automatic timezone changes as needed)
+
 ### Alarm
 A standard alarm that buzzes at the appointed time
 
@@ -53,9 +58,3 @@ Brain Teasers
 
 ### Oblique Strategies
 Phrases to promote creativity
-
-Automatic Time and Timezone Setting
-Weather – Daily and Hourly Forecasts
-Air Quality Index
-Quotes
-Habit Calendar
