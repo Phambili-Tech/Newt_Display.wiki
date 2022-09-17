@@ -20,8 +20,8 @@
 
 
 
-## FAQS
-* Placeholder 1
+## FAQs
+* [FAQs](FAQs)
 
 ## Get Your Own Newt
 * [Crowd Supply](https://www.crowdsupply.com/phambili/newt)
