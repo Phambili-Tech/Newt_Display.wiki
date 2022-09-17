@@ -1,5 +1,5 @@
 ## Getting Started
-* [Setup and Menu](Setup)
+* [Setup and Menu Navigation](Setup)
 
 ## APIs
 * [Overview](MQTT-API-Summary)
