@@ -6,6 +6,7 @@
 
 ## Advanced Usage
 * [Arduino](Arduino-Setup)
+* [Newt Hardware Overview](Newt-Hardware_Overview)
 * [Newt Codebase](Newt-Codebase)
 
 ## APIs
