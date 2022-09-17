@@ -4,6 +4,11 @@
 * [Upgrades](Upgrades)
 
 
+## Advanced Usage
+* [Arduino](Arduino-Setup)
+* [Hello World Arduino Program](Hello-World)
+* [Newt Codebase](Newt-Codebase)
+
 ## APIs
 * [Overview](MQTT-API-Summary)
 * [Weather](Weather-API)
