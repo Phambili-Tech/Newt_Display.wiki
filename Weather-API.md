@@ -122,7 +122,7 @@ https://developer.apple.com/documentation/weatherkitrestapi
             25, //C
             78  //F
         ],
-        "p": 0, //Chance of Precenpitation - %
+        "p": 0, //Chance of Precipitation - %
         "i": "C", //icon
         "uv": 0   //UV Index
     },
