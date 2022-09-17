@@ -1,5 +1,5 @@
 ## Getting Started
-* [Initial Power Up](MQTT-API-Summary)
+* [Getting Started](Getting_Started)
 
 ## APIs
 * [Overview](MQTT-API-Summary)
