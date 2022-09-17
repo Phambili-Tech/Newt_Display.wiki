@@ -6,7 +6,6 @@
 
 ## Advanced Usage
 * [Arduino](Arduino-Setup)
-* [Hello World Arduino Program](Hello-World)
 * [Newt Codebase](Newt-Codebase)
 
 ## APIs
