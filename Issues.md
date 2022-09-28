@@ -24,3 +24,7 @@ The over the air download for Newt will occasionally fail (we are uncertain why 
 * Plug your newt into a PC/computer and hit the reset button. A USB Drive should appear (a file named "Firmware.bin" will be in the drive).
 * Drag the file you downloaded (Newt.ino_latest.bin) onto the USB drive (same location as the Firmware.bin file).
 * Push the reset button
+
+## Newt selects the wrong location or time zone
+
+We are working on a patch to allow users to change the location and timezone. In the meantime, please log an issue via the this form (https://www.crowdsupply.com/phambili/newt/ask-question) and someone will reach out to provide a workaround.
