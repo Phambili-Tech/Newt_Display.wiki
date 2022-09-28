@@ -18,7 +18,8 @@
 * [Riddles](Riddle-API)
 * [**Source Code**](https://github.com/Phambili-Tech/Newt_Display/tree/master/src/Newt_Cloud)
 
-
+## Known Issues and Work Arounds
+* [Issues](Issues)
 
 ## FAQs
 * [FAQs](FAQs)
